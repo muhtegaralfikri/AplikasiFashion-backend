@@ -1,0 +1,22 @@
+// tsconfig.json (Untuk Solusi Utama)
+
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "es2022", // Menggunakan versi modern
+    "module": "nodenext", // Cocok dengan "type": "module" di package.json
+    "jsx": "react-jsx", // Biarkan saja, tidak masalah
+    "strict": true, // Aturan ketat, ini bagus untuk kualitas kode
+    "esModuleInterop": true, // Wajib ada untuk kompatibilitas
+    "skipLibCheck": true, // Melewati pengecekan file library
+    
+    /* Module Resolution Options */
+    "moduleResolution": "nodenext", // Wajib ada jika module adalah nodenext
+
+    /* Tambahan agar lebih robust */
+    "resolveJsonModule": true,
+    "isolatedModules": true
+  },
+  "include": ["**/*.ts"], // Memastikan semua file .ts di-scan
+  "exclude": ["node_modules"] // Folder yang diabaikan
+}
